@@ -2,10 +2,10 @@
 
 ## CodeAlpha Machine Learning Internship - Task 1
 
-### Project Overview
+### 📌Project Overview
 This project predicts whether a loan applicant is eligible for loan approval using machine learning classification algorithms.
 
-## Dataset
+## 📊Dataset
 Loan Prediction Problem Dataset
 
 ## Technologies Used
